@@ -1,0 +1,9 @@
+{
+  "version": "1.5.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/HoLLsYYY/Synthex_Update/releases/download/v1.5.0/Synthex-1.5.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNWVjNlhGY2MxaWhXS0JjSDk1NlRMenFTMmFCempybGFocXNJNmVGMTVHS0JrT3duWElxMSs0OG02UkpaZkpZUDhScGVVZi95UXZDL0ZnTUlZY2Zscnl6WlV3T2VnTmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk5NjY0CWZpbGU6U3ludGhleC0xLjUuMC5leGUJdmVyc2lvbjoxLjUuMAp3YjF4Z3Uwem5IaU1xUGo1QXdSU0tRQ3VNZktvNCtXcjFBOGtNS3hUNmNUSGdTN3ZwK1VDZjJkZVVrNHlPWHFPMTFwUG9nZGhUNHBaMjVsWVd5V0xEUT09Cg=="
+    }
+  }
+}
